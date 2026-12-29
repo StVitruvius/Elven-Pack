@@ -1,0 +1,10 @@
+IF
+  !Class(Myself,FIGHTER_THIEF)
+  Global("SRMyselfFiThHunts","LOCALS",0)
+THEN
+  RESPONSE #100
+    ChangeClass(Myself,FIGHTER_THIEF)
+    SetGlobal("SRMyselfFiThHunts","LOCALS",1)
+END
+
+

@@ -1,0 +1,10 @@
+IF
+  !Class(Myself,FIGHTER_MAGE_THIEF)
+  Global("SRMyselfFiMaThInfil","LOCALS",0)
+THEN
+  RESPONSE #100
+    ChangeClass(Myself,FIGHTER_MAGE_THIEF)
+    SetGlobal("SRMyselfFiMaThInfil","LOCALS",1)
+END
+
+

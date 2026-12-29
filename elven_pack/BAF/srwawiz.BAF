@@ -1,0 +1,10 @@
+IF
+  !Class(Myself,FIGHTER_MAGE)
+  Global("SRMyselfFiMaWarWiz","LOCALS",0)
+THEN
+  RESPONSE #100
+    ChangeClass(Myself,FIGHTER_MAGE)
+    SetGlobal("SRMyselfFiMaWarWiz","LOCALS",1)
+END
+
+

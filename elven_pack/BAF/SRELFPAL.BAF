@@ -1,0 +1,10 @@
+IF
+  !Class(Myself,FIGHTER_CLERIC)
+  Global("SRMyselfFiClPal","LOCALS",0)
+THEN
+  RESPONSE #100
+    ChangeClass(Myself,FIGHTER_CLERIC)
+    SetGlobal("SRMyselfFiClPal","LOCALS",1)
+END
+
+
