@@ -1,0 +1,196 @@
+BACKUP ~elven_pack/backup~
+AUTHOR ~St_Vitruvius~
+SUPPORT ~https://www.gibberlings3.net/forums/forum/28-miscellaneous-released-mods/~
+
+VERSION ~0.95~
+
+ASK_EVERY_COMPONENT
+
+LANGUAGE ~English~ ~English~                                  ~elven_pack/languages/english/setup.tra~
+
+
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+////////                                              ////////
+////////              Elven Kits:                     ////////
+////////                                              ////////
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+
+BEGIN @0
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+////////                                              ////////
+////////              Bladesinger Kit:                ////////
+////////                                              ////////
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+
+//Special Abilities and bonuses:
+COPY ~elven_pack/kits/bladesinger/srba_ab.spl~                ~override/srba_ab.spl~//to-hit, damage, calls change class-script, Changes names on recordscreen
+  SAY NAME1 @1
+  SAY UNIDENTIFIED_DESC @1
+
+COPY ~elven_pack/kits/bladesinger/srac.spl~                   ~override/srac.spl~   //+1 ac vs melee
+  SAY NAME1 @1
+  SAY UNIDENTIFIED_DESC @1
+
+ADD_KIT ~SRBladesinger~
+
+
+// appended to CLASWEAP.2da
+//Usable Weapon Groups:
+//Weapon Group:          SMALL_SWORD LARGE_SWORD BLUNT       MISSILE     BOW         SPIKED      AXE         SPEAR
+~SRBladesinger           1           1           0           0           0           1           1           1~
+
+// appended column-wise to WEAPPROF.2da
+//How many Weapon Proficiencies can be used:
+//Prof.:          LARGE_SWORD SMALL_SWORD BOW SPEAR BLUNT SPIKED AXE MISSILE BASTARDSWORD LONGSWORD SHORTSWORD AXE TWOHANDEDSWORD KATANA SCIMITARWAKISASHININJATO DAGGER WARHAMMER CLUB SPEAR HALBERD FLAILMORNINGSTAR MACE QUATERSTAFF CROSSBOW LONGBOW SHORTBOW DART SLING 2HANDED SWORDANDSHIELD SINGLEWEAPON 2WEAPON EXTRA2 EXTRA3 EXTRA4 EXTR5 EXTR6 EXTR7 EXTR8 EXTR9 EXTR10 EXTRA11 EXTRA12 EXTRA13 EXTRA14 EXTRA15 EXTRA16 EXTRA17 EXTRA18 EXTRA19 EXTRA20
+~SRBladesinger    5           5           0   0     5     5      5   0       5            5         5          5   0              5      5                        5      5         5    0     0       5                5    0           0        0       0        0    0     0       0              2            0       2      2      2      2     2     2     2     2     2      2       2       2       2       2       2       2       2       2       2 ~
+
+// appended to ABCLASRQ.2da
+//Minimum Ability Requirrements:
+//Ability:               STR     DEX     CON     INT    WIS      CHA
+~SRBladesinger           13      15      13      15      0       0~
+
+// appended to ABCLSMOD.2da
+//Ability Modifiers:
+//Ability:               STR     DEX     CON     INT    WIS      CHA
+~SRBladesinger           0       0       0       0       0       0~
+
+// appended to ABDCDSRQ.2da
+//Ability Requirrement to change TO this kit:
+//Ability:               STR     DEX     CON     INT    WIS      CHA
+~SRBladesinger           17      17      0       17      0       0~
+
+// appended to ABDCSCRQ.2da
+//Ability Requirrement to change FROM this kit:
+//Ability:               STR     DEX     CON     INT    WIS      CHA
+~SRBladesinger           15      15      0       15      0      0~
+
+// appended to ALIGNMNT.2da
+//Allowed Alignments:
+//Allignment:             LG      NG      CG      LN      N       CN      LE      NE      CE
+~SRBladesinger            1       1       1       1       1       1       1       1       1~
+
+// appended to DUALCLAS.2da
+//Allowed Dual-Class Possibilities:
+//Classes:                UNKNOWN
+~SRBladesinger            0       0       0       0       0       0~
+
+// path to CLAB-style .2da-file - The file determining abilities
+~elven_pack/kits/bladesinger/srbsingr.2DA~
+
+// PC races and classes allowed to use kit, added to KITTABLE.2da
+~K_F_E~
+
+// usability flag, added to KITLIST.2da
+~0x00004000   2~
+
+// HLA table; see LAUBBR.2da - The file detailing High Level Abilities
+~FM0~
+
+// starting equipment  for PC's in ToB, appended to 25STWEAP.2da
+~CHAN16  *  HELM07  BAG21  *  *  *  *  *  *  *  *  *  *  POTN52,5  POTN04,2  POTN14,5  *  *  SW1H35 ~
+
+// Lower, mixed and help kit names and descriptions, added to KITLIST.2da
+  SAY @2
+  SAY @2
+  SAY @3
+
+//Script changing the Class:
+COMPILE ~elven_pack/kits/bladesinger/srbsingr.baf~
+
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+////////                                              ////////
+////////              Elven Knight Kit:               ////////
+////////                                              ////////
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+
+//Orc racial enemy:
+COPY ~elven_pack/kits/elven_knight/srorchit.spl~              ~override/srorchit.spl~
+     SAY NAME1 @1
+     SAY UNIDENTIFIED_DESC @1
+COPY ~elven_pack/kits/elven_knight/srorchit.eff~              ~override/srorchit.eff~
+     SAY NAME1 @1
+     SAY UNIDENTIFIED_DESC @1
+
+ADD_KIT ~SRElven_Knight~
+
+// appended to CLASWEAP.2da
+//Usable Weapon Groups:
+//Weapon Group:           SMALL_SWORD LARGE_SWORD BLUNT       MISSILE     BOW         SPIKED      AXE         SPEAR
+~SRElven_Knight           1           1           1           1           1           1           1           1~
+
+// appended column-wise to WEAPPROF.2da
+//How many Weapon Proficiencies can be used:
+//Prof.:           LARGE_SWORD SMALL_SWORD BOW SPEAR BLUNT SPIKED AXE MISSILE BASTARDSWORD LONGSWORD SHORTSWORD AXE TWOHANDEDSWORD KATANA SCIMITARWAKISASHININJATO DAGGER WARHAMMER CLUB SPEAR HALBERD FLAILMORNINGSTAR MACE QUATERSTAFF CROSSBOW LONGBOW SHORTBOW DART SLING 2HANDED SWORDANDSHIELD SINGLEWEAPON 2WEAPON EXTRA2 EXTRA3 EXTRA4 EXTR5 EXTR6 EXTR7 EXTR8 EXTR9 EXTR10 EXTRA11 EXTRA12 EXTRA13 EXTRA14 EXTRA15 EXTRA16 EXTRA17 EXTRA18 EXTRA19 EXTRA20
+~SRElven_Knight    5           5           5   5     5     5      5   5       5            5         5          5   5              5      5                        5      5         5    5     5       5                5    5           5        5       5        5    5     2       2              2            3       2      2      2      2     2     2     2     2     2      2       2       2       2       2       2       2       2       2       2 ~
+
+// appended to ABCLASRQ.2da
+//Minimum Ability Requirrements:
+//Ability:                STR     DEX     CON     INT    WIS      CHA
+~SRElven_Knight           14      16      15      0      12       0~
+
+// appended to ABCLSMOD.2da
+//Ability Modifiers:
+//Ability:                STR     DEX     CON     INT    WIS      CHA
+~SRElven_Knight           0       0       0       0       0       0~
+
+// appended to ABDCDSRQ.2da
+//Ability Requirrement to change TO this kit:
+//Ability:                STR     DEX     CON     INT    WIS      CHA
+~SRElven_Knight           17      17      17       0      0       0~
+
+// appended to ABDCSCRQ.2da
+//Ability Requirrement to change FROM this kit:
+//Ability                 STR     DEX     CON     INT    WIS      CHA
+~SRElven_Knight           15      15      15       0      0      0~
+
+// appended to ALIGNMNT.2da
+//Allowed Alignments:
+//Allignment:              LG      LN      LE      NG      N       NE      CG      CN      CE
+~SRElven_Knight            1       0       0       1       0       0       1       0       0~
+
+// appended to DUALCLAS.2da
+//Allowed Dual-Class Possibilities:
+//Classes:                 UNKNOWN
+~SRElven_Knight            0       0       0       0       0       0~
+
+// path to CLAB-style .2da-file - The file determining abilities
+~elven_pack/kits/elven_knight/srelfknt.2DA~
+
+// PC races and classes allowed to use kit, added to KITTABLE.2da
+~K_F_E~
+
+// usability flag, added to KITLIST.2da
+~0x00004000   2~
+
+// HLA table; see LAUBBR.2da - The file detailing High Level Abilities
+~FM0~
+
+// starting equipment  for PC's in ToB, appended to 25STWEAP.2da
+//Gear:                                                                                       Weapon1
+~CHAN16  *  HELM07  BAG21  *  *  *  *  *  *  *  *  *  *  POTN52,5  POTN04,2  POTN14,5  HAMM07  SW1H27  STAF08 ~
+
+// Lower, mixed and help kit names and descriptions, added to KITLIST.2da
+  SAY @4
+  SAY @4
+  SAY @5
+
+
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+////////                                              ////////
+////////              Sounds & Portraits:             ////////
+////////                                              ////////
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+
+COPY ~elven_pack/portraits~                                   ~portraits~
+COPY ~elven_pack/sounds/Elf_M_1~                              ~sounds~
+
+
+AT_INTERACTIVE_EXIT ~VIEW elven_pack/languages/english/readme_english.txt~

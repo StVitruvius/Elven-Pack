@@ -1,0 +1,9 @@
+IF
+	Global("multypart1a","LOCALS",0)
+THEN
+	RESPONSE #100
+		ChangeClass(Myself,FIGHTER_MAGE)
+		SetGlobal("multypart1a","LOCALS",1)
+END
+
+
