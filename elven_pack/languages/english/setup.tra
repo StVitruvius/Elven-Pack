@@ -1,0 +1,53 @@
+//English Language-file
+@0 = ~The Elven Racial Package~
+
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+////////                                              ////////
+////////              Bladesinger Kit:                ////////
+////////                                              ////////
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+@1 = ~<No Text>~
+@2 = ~Bladesinger~
+@3 = ~Bladesinger: Of the rowing elves, few are as deadly as the Bladesinger. They are the masters of their weapons and have spent their lives in the study of their chosen weapons. They have also learned to cast spells while engaged in combat, and thus they double their might. While some may stay at home, defending the Elven way of life, the essence of civilization, Bladesingers go out and actively promote it. They do this by seeking out their races foes and eliminating them, either words, actions or both. Acting as both diplomats and one-elf-armies, they ensure the safety of the elven race.
+
+      Advantages:
+      - +1 THAC0 and +1 damage at first level
+      - +1 AC at first level and each sixth level afterwards
+      - Gains a "Defensive Spin" at first level and each fourth level afterwards
+      - Gains an "Offensive Spin" at first level and each fourth level afterwards
+
+      Disadvantages:
+      - +2 Casting Speed
+      - Recieves NO spells at the beginning of the game
+      - Cannot become proficient in two-handed weapons or missile weapons before after the game starts
+      - Can only spezialize specialize past normal weapon specialization at character generation
+      - Has a very limited use of weapons
+      - Must be an elf
+
+
+      Defensive Spin: Lasts 24 seconds granting -1 AC per level not exeding -10, but roots the character to the spot.
+      Offensive Spin: In a 24 second duration, this spin grants the Bladesigner a +2 to hit, +2 damage and an extra attack. Further, all attacks deals maximum damage.
+     ~
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+////////                                              ////////
+////////              Elven Knight Kit:               ////////
+////////                                              ////////
+//////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+@4 = ~Elven Knight~
+@5 = ~Elven Knight: Only the finest Gold elven warriors are chosen as knights, the elite defenders of Evermeet. Resplendent in shining elven plate, mounted upon proud, barded moon horses, armed with tall, white lances and enchanted elven long swords, the elven knights are a small but invincible handful of defenders, each worth a dozen ordinary warriors. By tradition, elven knights are Gold elves, although membership has sometimes been offered to those of other subraces. One legend claims that centuries ago, the knights of the Elven Court at Myth Drannor offered a knighthood to the human Sha'Quessir Mirabella, but this is dismissed as a fable.
+
+     Advantages:
+     - +1 to hit and damage every third level
+     - Gains Favoured Enemy: Orc
+
+     Disadvantages:
+     - Must be of Good Aleignment
+     - Must be Elf
+     ~
+
+
+
